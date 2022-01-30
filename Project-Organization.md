@@ -43,7 +43,7 @@ CompGlowers | This is a list of types that will be treated like the vanilla Comp
 There's really nothing to talk about here. My KeepOnGizmo is a pretty succinct example of how you can get into gizmos, but it doesn't do too much.
 
 ## Patches
-Too much to discuss in this section, go here for more info.
+Too much to discuss in this section - check out the individual patch sections in the sidebar for good info.
 
 ## ThingComps
 Again, nothing really to see here except for the comp's `PostExposeData` method, which takes care of saving and loading the data you put in there via the `Scribe_Values.Look` function call. Notably, your additional ThingComps are probably going to require an XML patch to get them on their Things automatically. See my [BuildingGizmoPatch.xml](https://github.com/NathanIkola/LightsOut/blob/master/Patches/BuildingGizmoPatch.xml) in the XML Patches directory of the mod for an example of what that might look like.
