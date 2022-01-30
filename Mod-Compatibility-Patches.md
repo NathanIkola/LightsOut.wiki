@@ -1,0 +1,4 @@
+## IModCompatibilityPatch
+This is my upsetting way to conditionally patch mods **without** adding them as dependencies to my mod, and without building my mod against a specific version of their mod. This allows other mod makers to perform binary-breaking updates without necessarily breaking my mod: as long as the functionality of their mod that I patch doesn't change, their updates will never cause an incompatibility with my mod.
+
+It is in desperate need of an update, because the system I have now works, but is tough to follow (even for me). If I haven't revamped the system and you'd like to add a compatibility patch, see if you can work out what's happening with the WallLights patch setup. If it's still confusing, feel free to reach out to me.
