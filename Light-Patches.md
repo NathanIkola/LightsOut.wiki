@@ -69,6 +69,8 @@ The above code works similarly to the previous snippet, but differs in one impor
 
 However, we can take advantage of this tick action to do what we want. The first line in the above snippet caches the current tick action for the toil - in this case that's the code that makes the Zzz appear above your pawn, among other things. We then overwrite the toil's tick action with a new anonymous function: this new function performs some "pre-tick" actions, calls the old tick action, then performs some "post-tick" actions once that's done. This allows us to hijack the toil's tick action to perform some other things that we want it to do.
 
+One final note about the above code: `asleep` is a _nullable_ bool, so the `else if (asleep == false)` line might seem a little redundant, but it can't be replaced by a simple `else` without causing unintended side effects.
+
 ---
 
 ## DisableLightGlowPatch
