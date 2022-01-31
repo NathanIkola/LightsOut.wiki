@@ -13,7 +13,7 @@ This is where I store code that many pieces of my mod may need to share.
 This is where I keep all of the gizmos that I create. This would be things like the "Keep On" button when you click on a light that my mod affects.
 
 ### [Patches](#patches-1)
-This is the real meat and potatoes of my mod, where I keep all of my C# patches. I think the subsequent namespaces within Patches are fairly self-explanatory, with the exception of Legacy and ModCompatibility.
+This is the real meat and potatoes of my mod, where I keep all of my C# patches.
 
 ### [ThingComps](#thingcomps-1)
 This is where I keep all of the ThingComps my mod adds. You can think of ThingComps as a way to add your own data to a RimWorld Thing and let it persist through saves.
@@ -43,7 +43,7 @@ CompGlowers | This is a list of types that will be treated like the vanilla Comp
 There's really nothing to talk about here. My KeepOnGizmo is a pretty succinct example of how you can get into gizmos, but it doesn't do too much.
 
 ## Patches
-Too much to discuss in this section - check out the individual patch sections in the sidebar for good info.
+There's really too much to discuss in this section - check out the individual patch sections in the sidebar for good info on each of the types of patches that I do.
 
 ## ThingComps
 Again, nothing really to see here except for the comp's `PostExposeData` method, which takes care of saving and loading the data you put in there via the `Scribe_Values.Look` function call. Notably, your additional ThingComps are probably going to require an XML patch to get them on their Things automatically. See my [BuildingGizmoPatch.xml](https://github.com/NathanIkola/LightsOut/blob/master/Patches/BuildingGizmoPatch.xml) in the XML Patches directory of the mod for an example of what that might look like.
