@@ -10,7 +10,7 @@ While this patch runs every tick, the vast majority of the time it exits after d
 
 ---
 
-## DisbaleLightGlowOnSleep
+## DisableLightGlowOnSleep
 Patched Type | Patched Method | Call Frequency
 --- | --- | ---
 Toils_LayDown | LayDown | Every time a pawn lays down for any reason (_including downs_)
