@@ -8,13 +8,13 @@ This patch simply replaces the power drawing message in the inspect panel with "
 
 ---
 
-## DisableBasePowerDrawOnSet
+## DisableBasePowerDrawOnGet
 Patched Type | Patched Method | Call Frequency
 --- | --- | ---
-CompPowerTrader | PowerOutput | Tick (?)
+CompPowerTrader | PowerOutput | Tick
 
 ### Description
-This patch modifies the power output of a building when it's set based on whether or not it's enabled. If it's enabled, it pulls the active power draw rate, and if it's inactive it pulls the standby power draw rate (_or 0 for lights_). The active/standby rates are configured in the mod settings.
+This patch modifies the power output of a building based on whether or not it's enabled. If it's enabled, it pulls the active power draw rate, and if it's inactive it pulls the standby power draw rate (_or 0 for lights_). The active/standby rates are configured in the mod settings.
 
 ---
 
