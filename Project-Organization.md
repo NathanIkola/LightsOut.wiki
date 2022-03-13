@@ -25,7 +25,7 @@ This is where I keep all of the ThingComps my mod adds. You can think of ThingCo
 This file is pretty much just responsible for loading the mod into the game and tracking a user's settings. If you want to add more settings, you'd just add another `Settings.GetHandle` function call in `SettingsChanged` and a new static field that exposes what the user chose. All of the rest is handled for you automatically.
 
 ## Common
-This namespace is home to the code that most other parts of the mod share. It's split logically by domains of control over things in the mod, having a file each for Glowers, Lights, Power, Rooms, and Table-related functions. You'll see references to these files sprinkled throughout the code, and they are great places to look if you're trying to figure out why my mod acts a specific way.
+This namespace is home to the code that most other parts of the mod share. It's split logically by domains of control over things in the mod, having a file each for Glowers, Lights, Resources (formerly called Power), Rooms, and Table-related functions. You'll see references to these files sprinkled throughout the code, and they are great places to look if you're trying to figure out why my mod acts a specific way.
 
 ## Gizmos
 There's really nothing to talk about here. My KeepOnGizmo is a pretty succinct example of how you can get into gizmos, but it doesn't do too much.
